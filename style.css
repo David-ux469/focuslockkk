@@ -1,0 +1,150 @@
+/* style.css */
+
+/* Reset básico */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: 'Arial', sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #1c1c1c, #111111);
+  color: #f0f0f0;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  min-height: 100vh;
+  padding: 20px;
+}
+
+.container {
+  background: #2c2c2c;
+  border-radius: 20px;
+  padding: 30px;
+  width: 100%;
+  max-width: 450px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.5);
+  text-align: center;
+  transition: all 0.3s ease;
+}
+
+/* Titular */
+h1 {
+  font-size: 2rem;
+  margin-bottom: 20px;
+  color: #ff6f61;
+}
+
+/* Timer */
+.timer-section {
+  margin-bottom: 30px;
+}
+
+#timer {
+  font-size: 3rem;
+  margin-bottom: 20px;
+  color: #61dafb;
+}
+
+.timer-section button,
+.timer-section input {
+  margin: 5px;
+  padding: 10px 15px;
+  border: none;
+  border-radius: 10px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.timer-section button {
+  background: #ff6f61;
+  color: #fff;
+}
+
+.timer-section button:hover {
+  background: #ff4b3e;
+}
+
+.timer-section input {
+  width: 80px;
+  text-align: center;
+  border: 1px solid #444;
+  background: #3c3c3c;
+  color: #fff;
+}
+
+/* XP Section */
+.xp-section {
+  margin-bottom: 30px;
+}
+
+.xp-section h2 {
+  font-size: 1.5rem;
+  color: #ffd700;
+}
+
+/* Skins */
+.skins-section h2 {
+  margin-bottom: 15px;
+  font-size: 1.5rem;
+}
+
+.skins {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+}
+
+.skin {
+  flex: 1 1 120px;
+  padding: 15px;
+  border-radius: 15px;
+  background: #444;
+  color: #ccc;
+  cursor: not-allowed;
+  transition: 0.3s;
+  text-align: center;
+}
+
+.skin.locked:hover {
+  background: #555;
+}
+
+.skin.unlocked {
+  cursor: pointer;
+  color: #fff;
+  background: #61dafb;
+}
+
+.skin.unlocked:hover {
+  background: #21a1f1;
+}
+
+/* Responsive */
+@media (max-width: 500px) {
+  .container {
+    padding: 20px;
+  }
+
+  h1 {
+    font-size: 1.8rem;
+  }
+
+  #timer {
+    font-size: 2.5rem;
+  }
+
+  .timer-section button,
+  .timer-section input {
+    padding: 8px 12px;
+    font-size: 0.9rem;
+  }
+
+  .skin {
+    flex: 1 1 100px;
+    padding: 12px;
+  }
+}

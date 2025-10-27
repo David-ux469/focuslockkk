@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Flow Lock Focus</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Flow Lock Focus</h1>
+
+    <div class="timer-section">
+      <div id="timer">00:00</div>
+      <button onclick="startTimer(25)">25 min</button>
+      <button onclick="startTimer(50)">50 min</button>
+      <input type="number" id="customMinutes" placeholder="Minutos">
+      <button onclick="startCustomTimer()">Iniciar</button>
+    </div>
+
+    <div class="xp-section">
+      <h2>XP: <span id="xp">0</span></h2>
+    </div>
+
+    <div class="skins-section">
+      <h2>Skins</h2>
+      <div class="skins">
+        <div id="skin1" class="skin locked" onclick="selectSkin('skin1')">Skin 1 (200 XP)</div>
+        <div id="skin2" class="skin locked" onclick="selectSkin('skin2')">Skin 2 (400 XP)</div>
+        <div id="skin3" class="skin locked" onclick="selectSkin('skin3')">Skin 3 (500 XP)</div>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
